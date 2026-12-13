@@ -62,8 +62,3 @@ You can [support me of boosty](https://boosty.to/vallek) if you like some of my 
 
 ## 💬 Want to offer me a job or have a question?
 Write me [an 📧 email](mailto:vwebdis@gmail.com) or text me on [telegram](https://t.me/webval). See you!
-
-## 📈 Github Stats
-<a href="https://github.com/Vallek">
-  <img style="margin:0.5rem" src="https://github-readme-stats.vercel.app/api?username=vallek&hide_rank=true&show_icons=true&line_height=27&count_private=true&title_color=da575c&text_color=c9cacc&icon_color=da575c&bg_color=1A2B34" alt="Vallek's GitHub Stats">
-</a>
